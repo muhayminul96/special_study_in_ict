@@ -4,7 +4,7 @@ Assignment 2. Dataset: ECG5000 (5,000 heartbeats, 140 points each, 5 classes).
 
 ## How to run
     pip install -r requirements.txt
-    jupyter notebook federated_ecg.ipynb
+    jupyter notebook coding_task_2.ipynb
 
 Run all cells. The data downloads automatically into `data/` from a public GitHub copy of ECG5000.
 It takes a few minutes on a CPU.
