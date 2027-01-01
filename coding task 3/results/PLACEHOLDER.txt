@@ -1,0 +1,3 @@
+A_* and B_* files here come from the ZKP and OT experiments (synthetic updates, CPU).
+Still missing: the C_* tables, summary.json and figures C1-C5. They need the full training run in Colab.
+After that run, replace this folder with the contents of results.zip and delete the PLACEHOLDER files.

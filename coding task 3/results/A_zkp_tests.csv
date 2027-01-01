@@ -1,0 +1,13 @@
+case,naive_accepts,batched_accepts,agree,reason_batched,naive_s,batched_s
+honest (all groups ≤ C_g),True,True,True,ok,0.5357913970947266,0.33653831481933594
+head ×4 C_head (honest prover),False,False,True,"norm bound violated in group ""head""",0.5186774730682373,0.3388679027557373
+lie: squares / 100,False,False,True,"square proof (eq. 2, batched) failed",0.21391677856445312,0.27840375900268555
+lie: non-binary bit,False,False,True,bit OR-proof (batched) failed,0.513115406036377,0.3262903690338135
+two first messages times -1,False,False,True,element outside G_q,0.06200408935546875,0.05757546424865723
+forged z1 (+1),False,False,True,"square proof (eq. 1, batched) failed",0.23341798782348633,0.22699594497680664
+forged first message T1 (re-hashed),False,False,True,"square proof (eq. 1, batched) failed",0.20851397514343262,0.23243951797485352
+forged bit response zb1 (+1),False,False,True,bit OR-proof (batched) failed,0.4873051643371582,0.328965425491333
+forged OR-split e0 (+1),False,False,True,bit OR-proof (batched) failed,0.3746163845062256,0.319063663482666
+replay in round 2,False,False,True,Fiat–Shamir challenge mismatch,0.20557808876037598,0.20449280738830566
+proof re-used by hospital 4,False,False,True,Fiat–Shamir challenge mismatch,0.2071690559387207,0.21533536911010742
+non-group element,False,False,True,element outside G_q,0.03027486801147461,0.028837203979492188

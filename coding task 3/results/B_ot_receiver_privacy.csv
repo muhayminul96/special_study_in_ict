@@ -1,0 +1,3 @@
+test,value,reference
+curious-sender classifier accuracy (5-fold CV),0.23600000000000004,chance = 0.25
+KS test PK_0 | bit=0 vs bit=1 (p-value),0.6475693022020359,p > 0.05 → indistinguishable
